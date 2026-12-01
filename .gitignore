@@ -1,0 +1,8 @@
+.taste-skill/
+shots/
+assets/client/
+assets/candidate/
+assets/catalog/
+assets/photos/
+Thumbs.db
+.DS_Store
